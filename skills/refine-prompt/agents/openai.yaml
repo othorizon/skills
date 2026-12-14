@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词精炼"
+  short_description: "重构任务、补全验证方法，再精简成一版可直接交给 Agent 的提示词"
+  default_prompt: "用 $refine-prompt 优化我上一条任务描述，保留原意和约束，只输出可直接使用的提示词。"
